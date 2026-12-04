@@ -1,0 +1,52 @@
+{
+  "title": "generation_jobs",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "project_id": {
+      "type": "integer"
+    },
+    "status": {
+      "type": "string"
+    },
+    "instruction": {
+      "type": "string",
+      "format": "text"
+    },
+    "mode": {
+      "type": "string"
+    },
+    "version_no": {
+      "type": "integer"
+    },
+    "error": {
+      "type": "string",
+      "format": "text"
+    },
+    "created_ts": {
+      "type": "string"
+    },
+    "updated_ts": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "project_id",
+    "status",
+    "instruction"
+  ],
+  "create_only": false
+}

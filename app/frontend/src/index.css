@@ -1,0 +1,135 @@
+@import url("https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --shadow-sm: 0 2px 6px -1px rgba(0, 37, 51, 0.08);
+    --foreground: 0 0% 10%;
+    --accent: 216 85% 93%;
+    --muted: 216 20% 96%;
+    --shadow-lg: 0 12px 28px -6px rgba(0, 37, 51, 0.14);
+    --muted-foreground: 0 0% 40%;
+    --font-serif: "Libre Caslon Text", ui-serif, serif;
+    --shadow-xl: 0 20px 40px -10px rgba(0, 37, 51, 0.18);
+    --shadow-xs: 0 1px 3px 0 rgba(0, 37, 51, 0.05);
+    --card-foreground: 0 0% 10%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 215.4 99.5% 41.2%;
+    --shadow-2xl: 0 28px 56px -14px rgba(0, 37, 51, 0.24);
+    --secondary: 216 80% 96%;
+    --background: 0 0% 100%;
+    --card: 0 0% 100%;
+    --accent-foreground: 0 0% 25%;
+    --popover: 0 0% 100%;
+    --shadow-2xs: 0 1px 2px 0 rgba(0, 37, 51, 0.04);
+    --font-sans: Roboto, ui-sans-serif, system-ui, sans-serif;
+    --primary-foreground: 0 0% 100%;
+    --destructive: 5 85% 57%;
+    --secondary-foreground: 0 0% 25%;
+    --shadow-md: 0 6px 18px -3px rgba(0, 37, 51, 0.12);
+    --shadow: 0 4px 12px -2px rgba(0, 37, 51, 0.10);
+    --font-mono: "Roboto Mono", ui-monospace, "SFMono-Regular", monospace;
+    --radius: 0.75rem;
+    --primary: 215.4 99.5% 41.2%;
+    --border: 216 22% 90%;
+    --popover-foreground: 0 0% 10%;
+    --input: 216 22% 90%;
+
+    --sidebar-background: 216 20% 98%;
+    --sidebar-foreground: 0 0% 25%;
+    --sidebar-primary: 215.4 99.5% 41.2%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 216 85% 93%;
+    --sidebar-accent-foreground: 0 0% 25%;
+    --sidebar-border: 216 22% 90%;
+    --sidebar-ring: 215.4 99.5% 41.2%;
+  }
+
+  .dark {
+    --shadow-sm: 0 2px 6px -1px rgba(0, 0, 0, 0.42);
+    --foreground: 0 0% 96%;
+    --accent: 216 32% 22%;
+    --muted: 216 30% 16%;
+    --shadow-lg: 0 12px 28px -6px rgba(0, 0, 0, 0.58);
+    --muted-foreground: 0 0% 68%;
+    --shadow-xl: 0 20px 40px -10px rgba(0, 0, 0, 0.64);
+    --shadow-xs: 0 1px 3px 0 rgba(0, 0, 0, 0.36);
+    --card-foreground: 0 0% 96%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 215 95% 62%;
+    --shadow-2xl: 0 28px 56px -14px rgba(0, 0, 0, 0.72);
+    --secondary: 216 32% 18%;
+    --background: 216 45% 8%;
+    --card: 216 38% 12%;
+    --accent-foreground: 0 0% 96%;
+    --popover: 216 38% 12%;
+    --shadow-2xs: 0 1px 2px 0 rgba(0, 0, 0, 0.30);
+    --primary-foreground: 0 0% 98%;
+    --destructive: 5 75% 55%;
+    --secondary-foreground: 0 0% 96%;
+    --shadow-md: 0 6px 18px -3px rgba(0, 0, 0, 0.52);
+    --shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.48);
+    --radius: 0.75rem;
+    --primary: 215 95% 62%;
+    --border: 216 28% 22%;
+    --popover-foreground: 0 0% 96%;
+    --input: 216 28% 22%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .font-serif-accent {
+    font-family: var(--font-serif);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow);
+  }
+
+  .shadow-soft-lg {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .code-font {
+    font-family: var(--font-mono);
+  }
+}
+
+@keyframes caret-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.streaming-caret::after {
+  content: "▍";
+  margin-left: 2px;
+  color: hsl(var(--primary));
+  animation: caret-blink 1s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .streaming-caret::after {
+    animation: none;
+  }
+}

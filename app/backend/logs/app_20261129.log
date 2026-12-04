@@ -1,0 +1,61 @@
+2026-11-29 19:19:19,841 - main - INFO - === Logging system initialized ===
+2026-11-29 19:19:19,841 - main - INFO - Log file: logs/app_20261129.log
+2026-11-29 19:19:19,841 - main - INFO - Log level: DEBUG
+2026-11-29 19:19:19,841 - main - INFO - Log date: 20261129
+2026-11-29 19:19:20,246 - main - INFO - Included router: routers.aihub.router
+2026-11-29 19:19:21,430 - main - INFO - Included router: routers.auth.router
+2026-11-29 19:19:21,463 - main - INFO - Included router: routers.health.router
+2026-11-29 19:19:21,634 - main - INFO - Included router: routers.project_messages.router
+2026-11-29 19:19:21,721 - main - INFO - Included router: routers.project_versions.router
+2026-11-29 19:19:21,826 - main - INFO - Included router: routers.projects.router
+2026-11-29 19:19:21,875 - main - INFO - Included router: routers.settings.router
+2026-11-29 19:19:21,973 - main - INFO - Included router: routers.storage.router
+2026-11-29 19:19:22,130 - main - INFO - Included router: routers.user.router
+2026-11-29 19:19:22,133 - main - INFO - === Application startup initiated ===
+2026-11-29 19:19:22,133 - main - INFO - === Application startup completed successfully ===
+2026-11-29 19:19:39,045 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-11-29 19:19:39,129 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-11-29 19:19:39,137 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-11-29 19:19:39,138 - core.database - INFO - Using QueuePool for non-Lambda environment (pool_pre_ping=True, pool_size=5, max_overflow=5, pool_recycle=280s, pool_timeout=30s, pool_use_lifo=True)
+2026-11-29 19:19:39,253 - core.database - INFO - Database connection initialized successfully
+2026-11-29 19:20:03,719 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-11-29 19:21:08,795 - main - INFO - === Logging system initialized ===
+2026-11-29 19:21:08,795 - main - INFO - Log file: logs/app_20261129.log
+2026-11-29 19:21:08,795 - main - INFO - Log level: DEBUG
+2026-11-29 19:21:08,795 - main - INFO - Log date: 20261129
+2026-11-29 19:21:08,896 - main - INFO - Included router: routers.aihub.router
+2026-11-29 19:21:09,752 - main - INFO - Included router: routers.auth.router
+2026-11-29 19:21:09,756 - main - INFO - Included router: routers.health.router
+2026-11-29 19:21:09,795 - main - INFO - Included router: routers.project_messages.router
+2026-11-29 19:21:09,822 - main - INFO - Included router: routers.project_versions.router
+2026-11-29 19:21:09,842 - main - INFO - Included router: routers.projects.router
+2026-11-29 19:21:09,882 - main - INFO - Included router: routers.settings.router
+2026-11-29 19:21:09,903 - main - INFO - Included router: routers.storage.router
+2026-11-29 19:21:09,922 - main - INFO - Included router: routers.user.router
+2026-11-29 19:21:09,925 - main - INFO - === Application startup initiated ===
+2026-11-29 19:21:09,925 - main - INFO - === Application startup completed successfully ===
+2026-11-29 19:21:36,296 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-11-29 19:21:36,380 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-11-29 19:21:36,388 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-11-29 19:21:36,390 - core.database - INFO - Using QueuePool for non-Lambda environment (pool_pre_ping=True, pool_size=5, max_overflow=5, pool_recycle=280s, pool_timeout=30s, pool_use_lifo=True)
+2026-11-29 19:21:36,503 - core.database - INFO - Database connection initialized successfully
+2026-11-29 19:22:58,299 - main - INFO - === Logging system initialized ===
+2026-11-29 19:22:58,299 - main - INFO - Log file: logs/app_20261129.log
+2026-11-29 19:22:58,299 - main - INFO - Log level: DEBUG
+2026-11-29 19:22:58,299 - main - INFO - Log date: 20261129
+2026-11-29 19:22:58,404 - main - INFO - Included router: routers.aihub.router
+2026-11-29 19:22:59,336 - main - INFO - Included router: routers.auth.router
+2026-11-29 19:22:59,339 - main - INFO - Included router: routers.health.router
+2026-11-29 19:22:59,383 - main - INFO - Included router: routers.project_messages.router
+2026-11-29 19:22:59,404 - main - INFO - Included router: routers.project_versions.router
+2026-11-29 19:22:59,427 - main - INFO - Included router: routers.projects.router
+2026-11-29 19:22:59,439 - main - INFO - Included router: routers.settings.router
+2026-11-29 19:22:59,463 - main - INFO - Included router: routers.storage.router
+2026-11-29 19:22:59,487 - main - INFO - Included router: routers.user.router
+2026-11-29 19:22:59,490 - main - INFO - === Application startup initiated ===
+2026-11-29 19:22:59,490 - main - INFO - === Application startup completed successfully ===
+2026-11-29 19:23:02,462 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-11-29 19:23:02,547 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-11-29 19:23:02,558 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-11-29 19:23:02,559 - core.database - INFO - Using QueuePool for non-Lambda environment (pool_pre_ping=True, pool_size=5, max_overflow=5, pool_recycle=280s, pool_timeout=30s, pool_use_lifo=True)
+2026-11-29 19:23:02,680 - core.database - INFO - Database connection initialized successfully

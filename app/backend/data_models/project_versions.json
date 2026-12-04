@@ -1,0 +1,43 @@
+{
+  "title": "project_versions",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "project_id": {
+      "type": "integer"
+    },
+    "version_no": {
+      "type": "integer"
+    },
+    "code": {
+      "type": "string",
+      "format": "text"
+    },
+    "summary": {
+      "type": "string",
+      "format": "text"
+    },
+    "created_ts": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "project_id",
+    "version_no",
+    "code"
+  ],
+  "create_only": false
+}

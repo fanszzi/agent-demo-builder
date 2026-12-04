@@ -1,0 +1,7 @@
+allowBuilds:
+  '@metagptx/vite-plugin-source-locator': false
+  '@swc/core': false
+  esbuild: false
+  simple-git-hooks: false
+minimumReleaseAgeExclude:
+  - '@babel/standalone@7.29.17'

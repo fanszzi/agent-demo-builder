@@ -1,0 +1,15 @@
+{
+  "chat_id": "67b3bf3140214e2ca9af0a22afa5c8a4",
+  "type": "project",
+  "assets": [
+    {
+      "type": "document",
+      "title": "Demo说明文档.md",
+      "file_path": "assets/documents/Demo说明文档.md",
+      "export_path": "assets/documents/Demo说明文档.md",
+      "source": "workspace",
+      "updated_at": "2026-11-30T03:19:43Z",
+      "size": 7594
+    }
+  ]
+}
