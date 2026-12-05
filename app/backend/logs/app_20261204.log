@@ -123,3 +123,8 @@
 2026-12-04 10:05:54,382 - httpcore.http11 - DEBUG - response_closed.complete
 2026-12-04 10:05:54,384 - httpcore.http11 - DEBUG - receive_response_body.failed exception=GeneratorExit()
 2026-12-04 13:50:16,906 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-12-04 14:06:42,196 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-12-04 14:06:50,660 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-12-04 14:45:35,990 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-12-04 16:33:05,549 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-12-05 14:15:11,785 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
